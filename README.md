@@ -50,7 +50,7 @@
  
 ## 📷 02 · 第一次见面和后来的拥抱
  
-![Our First Meeting](FirstLook.png)
+![Our First Meeting](FirstDateLook.png)
   
 仔仔细细地回忆了我俩第一次正经见面（约会）的场景
  
@@ -70,7 +70,7 @@
  
 ## 🚄 03 · 关于下一次见面的想象
  
-![Our Next Journey](MatchingLook.png)
+![Our Next Journey](MatchingOutfitLook.png)
  
 那这一张里我想描绘的大概是对每个**下一次**见面的期待
  
