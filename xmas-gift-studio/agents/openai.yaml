@@ -1,0 +1,4 @@
+interface:
+  display_name: "圣诞礼盒与人物插画"
+  short_description: "续作情侣插画与圣诞礼盒视频，保留人物原色、立牌透视和标签贴合"
+  default_prompt: "使用 $xmas-gift-studio 接续圣诞礼盒项目，按最新要求修改并检查开盒遮挡。"
